@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="460" viewBox="0 0 1120 460" role="img" aria-label="Acoustic SPL Spectrum">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050c16"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="cyanArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#39e6ff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#39e6ff" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="amberArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb347" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffb347" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="redArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff4757" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ff4757" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="greenArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38f2b8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38f2b8" stop-opacity="0.01"/>
+    </linearGradient>
+    <pattern id="gridPat" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#102940" stroke-width="0.7" opacity="0.5"/>
+    </pattern>
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowAmber" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowRed" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1120" height="460" rx="12" fill="url(#bgGrad)" stroke="#1b4768" stroke-width="1.5"/>
+  <rect width="1120" height="460" rx="12" fill="url(#gridPat)" opacity="0.7"/>
+  
+  <g stroke="#39e6ff" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M 10 28 L 10 10 L 28 10"/>
+    <path d="M 1092 10 L 1110 10 L 1110 28"/>
+    <path d="M 10 432 L 10 450 L 28 450"/>
+    <path d="M 1092 450 L 1110 450 L 1110 432"/>
+  </g>
+  <text x="34" y="40" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="3" fill="#39e6ff" font-weight="700">FIG. 04 // ACOUSTIC STEALTH SPECTRUM (dB SPL)</text>
+  <text x="34" y="68" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="25" font-weight="800" fill="#ffffff">Why the Inner Porcelain Wall Beats the Water Part (<tspan fill="#39e6ff">+18 dB Louder</tspan>)</text>
+  <text x="1086" y="40" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">+10 dB ≈ 2× PERCEIVED LOUDNESS · LOGARITHMIC SCALE</text>
+
+  <line x1="315.0" y1="108" x2="315.0" y2="394" stroke="#14324d" stroke-width="1"/><text x="315.0" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">30 dB</text><line x1="386.6" y1="108" x2="386.6" y2="394" stroke="#0d2236" stroke-width="1"/><text x="386.6" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">35 dB</text><line x1="458.3" y1="108" x2="458.3" y2="394" stroke="#14324d" stroke-width="1"/><text x="458.3" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">40 dB</text><line x1="529.9" y1="108" x2="529.9" y2="394" stroke="#0d2236" stroke-width="1"/><text x="529.9" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">45 dB</text><line x1="601.5" y1="108" x2="601.5" y2="394" stroke="#14324d" stroke-width="1"/><text x="601.5" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">50 dB</text><line x1="673.2" y1="108" x2="673.2" y2="394" stroke="#0d2236" stroke-width="1"/><text x="673.2" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">55 dB</text><line x1="744.8" y1="108" x2="744.8" y2="394" stroke="#14324d" stroke-width="1"/><text x="744.8" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">60 dB</text><line x1="816.4" y1="108" x2="816.4" y2="394" stroke="#0d2236" stroke-width="1"/><text x="816.4" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">65 dB</text><line x1="888.1" y1="108" x2="888.1" y2="394" stroke="#14324d" stroke-width="1"/><text x="888.1" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">70 dB</text><line x1="959.7" y1="108" x2="959.7" y2="394" stroke="#0d2236" stroke-width="1"/><text x="959.7" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">75 dB</text><line x1="1031.3" y1="108" x2="1031.3" y2="394" stroke="#14324d" stroke-width="1"/><text x="1031.3" y="416" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#536f87">80 dB</text>
+  
+        <text x="301" y="142" text-anchor="end" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#7e9bb3">Quiet Library (Reference)</text>
+        <rect x="315" y="125" width="745" height="24" rx="4" fill="#0b1727" opacity="0.7"/>
+        <rect x="315" y="128" width="86.0" height="18" rx="3" fill="#456a85" opacity="0.18"/>
+        <rect x="401.0" y="126" width="57.3" height="22" rx="4" fill="#456a85" opacity="0.95"/>
+        <text x="468.3" y="141" text-anchor="start" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#7e9bb3">36–40 dB · <tspan fill="#7e9bb3" font-weight="400">Peaceful coexistence</tspan></text>
+      
+
+        <text x="301" y="186" text-anchor="end" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#7e9bb3">Exterior Floor Miss (Sim)</text>
+        <rect x="315" y="169" width="745" height="24" rx="4" fill="#0b1727" opacity="0.7"/>
+        <rect x="315" y="172" width="157.6" height="18" rx="3" fill="#64748b" opacity="0.18"/>
+        <rect x="472.6" y="170" width="28.7" height="22" rx="4" fill="#64748b" opacity="0.95"/>
+        <text x="511.3" y="185" text-anchor="start" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#7e9bb3">41–43 dB · <tspan fill="#7e9bb3" font-weight="400">Silent acoustically. Loud emotionally.</tspan></text>
+      
+
+        <text x="301" y="230" text-anchor="end" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">Porcelain_Wall: Banger Zone (Sim)</text>
+        <rect x="315" y="213" width="745" height="24" rx="4" fill="#0b1727" opacity="0.7"/>
+        <rect x="315" y="216" width="236.4" height="18" rx="3" fill="#ffb347" opacity="0.18"/>
+        <rect x="551.4" y="214" width="35.8" height="22" rx="4" fill="#ffb347" opacity="0.95"/>
+        <text x="597.2" y="229" text-anchor="start" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#ffb347">46.5–49 dB · <tspan fill="#7e9bb3" font-weight="400">THE GOLDEN TARGET · 3 AM stealth approved</tspan></text>
+      
+
+        <text x="301" y="274" text-anchor="end" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#7e9bb3">Normal Conversation (Reference)</text>
+        <rect x="315" y="257" width="745" height="24" rx="4" fill="#0b1727" opacity="0.7"/>
+        <rect x="315" y="260" width="372.5" height="18" rx="3" fill="#456a85" opacity="0.18"/>
+        <rect x="687.5" y="258" width="57.3" height="22" rx="4" fill="#456a85" opacity="0.95"/>
+        <text x="754.8" y="273" text-anchor="start" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#7e9bb3">56–60 dB · <tspan fill="#7e9bb3" font-weight="400">Baseline household awareness</tspan></text>
+      
+
+        <text x="301" y="318" text-anchor="end" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">Water_Zone: Dead-Center (Sim)</text>
+        <rect x="315" y="301" width="745" height="24" rx="4" fill="#0b1727" opacity="0.7"/>
+        <rect x="315" y="304" width="415.5" height="18" rx="3" fill="#39e6ff" opacity="0.18"/>
+        <rect x="730.5" y="302" width="114.6" height="22" rx="4" fill="#39e6ff" opacity="0.95"/>
+        <text x="718.5" y="317" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#39e6ff">59–67 dB · <tspan fill="#7e9bb3" font-weight="400">LOUD AF · Echoes across 3 bedrooms</tspan></text>
+      
+
+        <text x="301" y="362" text-anchor="end" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">Rim_Collision_Torus: CLIPPING (Sim)</text>
+        <rect x="315" y="345" width="745" height="24" rx="4" fill="#0b1727" opacity="0.7"/>
+        <rect x="315" y="348" width="616.1" height="18" rx="3" fill="#ff4757" opacity="0.18"/>
+        <rect x="931.1" y="346" width="43.0" height="22" rx="4" fill="#ff4757" opacity="0.95"/>
+        <text x="919.1" y="361" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#ff4757">73–76 dB · <tspan fill="#7e9bb3" font-weight="400">CATASTROPHIC · Immediate shame + cleanup</tspan></text>
+      
+
+  <rect x="315" y="428" width="745" height="2" fill="#1b4768"/>
+  <text x="687.5" y="444" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" fill="#7e9bb3">Every +10 dB represents 10× acoustic energy. Hitting dead-center water (67 dB) emits ~100× the acoustic energy of the porcelain slope (47 dB).</text>
+  
+</svg>
